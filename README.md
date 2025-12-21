@@ -85,4 +85,4 @@
 
 Эксперимент запускается из файла `main.py`.
 
-Streamlit url: http://localhost:8501
+Streamlit url: https://appliedpythonproject1-njwhscbcw8xc5jalbfsyma.streamlit.app/
